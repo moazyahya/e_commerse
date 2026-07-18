@@ -1,0 +1,14 @@
+flutter_native_splash:
+
+  android: true
+  ios: true
+
+  color: "#004182"
+  image: assets/images/Splash_Screen.png
+
+  fullscreen: true
+
+  android_12:
+    color: "#004182"
+    image: assets/images/Splash_Screen.png
+    branding: assets/images/Splash_Screen_logo.png
